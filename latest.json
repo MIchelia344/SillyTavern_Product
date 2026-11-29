@@ -1,7 +1,8 @@
 {
-  "version": "v20261114-1709",
-  "builtAt": "2026-11-14T09:09:56.574Z",
+  "version": "v20261129-1851",
+  "builtAt": "2026-11-29T10:51:38.903Z",
   "files": [
-    "dist/CrazyME/手机PhoNE/index.js"
+    "dist/CrazyME/手机PhoNE/index.js",
+    "dist/CrazyME/手机PhoNE/LICENSE-Phosphor.txt"
   ]
 }
