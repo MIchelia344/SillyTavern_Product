@@ -1,8 +1,21 @@
 {
-  "version": "v20261205-1647",
-  "builtAt": "2026-12-05T08:47:02.138Z",
+  "version": "v20261208-185913",
+  "builtAt": "2026-12-08T10:59:15.441Z",
   "files": [
     "dist/CrazyME/手机PhoNE/index.js",
-    "dist/CrazyME/手机PhoNE/LICENSE-Phosphor.txt"
+    "dist/CrazyME/手机PhoNE/LICENSE-Phosphor.txt",
+    "dist/CrazyME/状态栏收纳/index.js"
+  ],
+  "entries": [
+    {
+      "path": "dist/CrazyME/手机PhoNE/index.js",
+      "label": "手机PhoNE",
+      "kind": "script"
+    },
+    {
+      "path": "dist/CrazyME/状态栏收纳/index.js",
+      "label": "状态栏收纳",
+      "kind": "script"
+    }
   ]
 }
