@@ -1,10 +1,11 @@
 {
-  "version": "v20261210-110851",
-  "builtAt": "2026-12-10T03:08:54.372Z",
+  "version": "v20261212-133437",
+  "builtAt": "2026-12-12T05:34:40.196Z",
   "files": [
     "dist/CrazyME/手机PhoNE/index.js",
     "dist/CrazyME/手机PhoNE/LICENSE-Phosphor.txt",
-    "dist/CrazyME/状态栏收纳/index.js"
+    "dist/CrazyME/状态栏收纳/index.js",
+    "dist/CrazyME/世界书发送开关/index.js"
   ],
   "entries": [
     {
@@ -15,6 +16,11 @@
     {
       "path": "dist/CrazyME/状态栏收纳/index.js",
       "label": "状态栏收纳",
+      "kind": "script"
+    },
+    {
+      "path": "dist/CrazyME/世界书发送开关/index.js",
+      "label": "世界书发送开关",
       "kind": "script"
     }
   ]
