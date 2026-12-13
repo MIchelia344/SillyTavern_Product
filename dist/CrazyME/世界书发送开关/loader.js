@@ -6,7 +6,7 @@
 const REPO = "MIchelia344/SillyTavern_Product";
 const BRANCH = "main";
 const FILE = "dist/CrazyME/%E4%B8%96%E7%95%8C%E4%B9%A6%E5%8F%91%E9%80%81%E5%BC%80%E5%85%B3/index.js";
-const FALLBACK = "v20261212-133437";
+const FALLBACK = "v20261213-212841";
 const LABEL = "[世界书发送开关]";
 const TIMEOUT_MS = 3500;
 // jsdelivr 和国内常见的同构镜像，按顺序试；前面几个在国内可能超时，由后面兜底。
