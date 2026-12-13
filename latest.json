@@ -5,8 +5,7 @@
     "dist/CrazyME/手机PhoNE/index.js",
     "dist/CrazyME/手机PhoNE/LICENSE-Phosphor.txt",
     "dist/CrazyME/状态栏收纳/index.js",
-    "dist/CrazyME/世界书发送开关/index.js",
-    "dist/CrazyME/过滤其他角色世界书/index.js"
+    "dist/CrazyME/世界书发送开关/index.js"
   ],
   "entries": [
     {
@@ -22,11 +21,6 @@
     {
       "path": "dist/CrazyME/世界书发送开关/index.js",
       "label": "世界书发送开关",
-      "kind": "script"
-    },
-    {
-      "path": "dist/CrazyME/过滤其他角色世界书/index.js",
-      "label": "过滤其他角色世界书",
       "kind": "script"
     }
   ]
