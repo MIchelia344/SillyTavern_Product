@@ -6,7 +6,7 @@
 const REPO = "MIchelia344/SillyTavern_Product";
 const BRANCH = "main";
 const FILE = "dist/CrazyME/%E7%8A%B6%E6%80%81%E6%A0%8F%E6%94%B6%E7%BA%B3/index.js";
-const FALLBACK = "v20261208-185913";
+const FALLBACK = "v20261215-172115";
 const LABEL = "[状态栏收纳]";
 const TIMEOUT_MS = 3500;
 // jsdelivr 和国内常见的同构镜像，按顺序试；前面几个在国内可能超时，由后面兜底。
