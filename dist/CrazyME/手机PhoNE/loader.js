@@ -6,7 +6,7 @@
 const REPO = "MIchelia344/SillyTavern_Product";
 const BRANCH = "main";
 const FILE = "dist/CrazyME/%E6%89%8B%E6%9C%BAPhoNE/index.js";
-const FALLBACK = "v20261210-110851";
+const FALLBACK = "v20261219-234040";
 const LABEL = "[手机PhoNE]";
 const TIMEOUT_MS = 3500;
 // jsdelivr 和国内常见的同构镜像，按顺序试；前面几个在国内可能超时，由后面兜底。
@@ -56,8 +56,8 @@ async function tagFromGitHub() {
 // 镜像的 latest.json 可能有 12 小时边缘缓存，GitHub API 最新但常被墙；
 // tag 名按时间排序，新版本包含秒，旧版本仍可比较。
 const [manifestTags, githubTag] = await Promise.all([tagsFromMirrors(), tagFromGitHub()]);
-const candidates = [...manifestTags, githubTag].filter(Boolean).sort();
-const tag = candidates.length ? candidates[candidates.length - 1] : FALLBACK;
+const candidates = [...manifestTags, githubTag, FALLBACK].filter(t => /^v\d{8}-\d{6}$/.test(t)).sort();
+let tag = candidates.at(-1) || FALLBACK;
 
 // 逐个镜像试 import，第一个成功的就用它；全部失败再换内置版本重试一轮。
 async function importFromMirrors(tagToLoad) {
@@ -76,8 +76,12 @@ console.info(LABEL + ' 加载版本', tag);
 let usedMirror = await importFromMirrors(tag);
 if (!usedMirror && tag !== FALLBACK) {
   console.warn(LABEL + ' 最新版本在所有镜像都失败，退回内置版本', FALLBACK);
-  usedMirror = await importFromMirrors(FALLBACK);
+  tag = FALLBACK;
+  usedMirror = await importFromMirrors(tag);
 }
-if (usedMirror) console.info(LABEL + ' 已从镜像加载', usedMirror);
-else console.warn(LABEL + ' 所有镜像都加载失败，请检查网络或换镜像');
+if (usedMirror) {
+  // 只有 import 完成才留下本次执行记录。验收在当前脚本 iframe 内读取，避免误用旧日志。
+  globalThis.__tavernRelease = { tag, url: fileUrl(usedMirror, tag) };
+  console.info(LABEL + ' 已从镜像加载', usedMirror);
+} else console.warn(LABEL + ' 所有镜像都加载失败，请检查网络或换镜像');
 })();
