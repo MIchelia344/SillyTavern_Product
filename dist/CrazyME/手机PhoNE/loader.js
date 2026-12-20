@@ -6,7 +6,7 @@
 const REPO = "MIchelia344/SillyTavern_Product";
 const BRANCH = "main";
 const FILE = "dist/CrazyME/%E6%89%8B%E6%9C%BAPhoNE/index.js";
-const FALLBACK = "v20261219-234040";
+const FALLBACK = "v20261220-191439";
 const LABEL = "[手机PhoNE]";
 const TIMEOUT_MS = 3500;
 // jsdelivr 和国内常见的同构镜像，按顺序试；前面几个在国内可能超时，由后面兜底。
